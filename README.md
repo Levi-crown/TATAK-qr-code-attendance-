@@ -1,18 +1,32 @@
-<p align="center"><img src="assets/school.svg" alt="Tatak QR Code Attendance" width="100%"></p>
+<p align="center">
+  <img src="assets/logo.png" alt="Tatak logo" width="180">
+</p>
+
+<h1 align="center">Tatak QR Code Attendance</h1>
 
 <p align="center">
-  <b><a href="https://github.com/Levi-crown/TATAK-qr-code-attendance-/releases/latest">Download the latest APK</a></b><br>
-  <sub>Android 7.0 or newer. One app for students, one for teachers.</sub>
+  Attendance in one scan. The teacher shows a QR code, the class scans it, done.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Levi-crown/TATAK-qr-code-attendance-/releases/latest"><img src="https://img.shields.io/github/v/release/Levi-crown/TATAK-qr-code-attendance-?label=latest&color=0B7D4F" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-0B7D4F?logo=android&logoColor=white" alt="Android 7.0 or newer">
+  <img src="https://img.shields.io/badge/Flutter-3.50-02569B?logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Firebase-Auth%20%2B%20Firestore-FFCA28?logo=firebase&logoColor=black" alt="Firebase">
+</p>
+
+<p align="center">
+  <b><a href="https://github.com/Levi-crown/TATAK-qr-code-attendance-/releases/latest">Download the APK</a></b>
 </p>
 
 <br>
 
-<table>
+<table align="center">
   <tr>
     <td align="center"><img src="assets/screenshots/s-home.jpg" width="190" alt="The student home screen with Scan Session, Join a Class and the enrolled subjects"></td>
-    <td align="center"><img src="assets/screenshots/s-attendance.jpg" width="190" alt="The student attendance report: a donut of present and absent sessions and the attendance heartbeat chart"></td>
+    <td align="center"><img src="assets/screenshots/s-attendance.jpg" width="190" alt="The student attendance report: a donut of present and absent sessions and the attendance chart"></td>
     <td align="center"><img src="assets/screenshots/t-dashboard.jpg" width="190" alt="The teacher dashboard with subjects, students and the attendance rate"></td>
-    <td align="center"><img src="assets/screenshots/t-subject.jpg" width="190" alt="A subject with Start Attendance and its four enrolled students"></td>
+    <td align="center"><img src="assets/screenshots/t-subject.jpg" width="190" alt="A subject with Start Attendance and its enrolled students"></td>
   </tr>
   <tr>
     <td align="center"><sub>Student home</sub></td>
@@ -22,72 +36,78 @@
   </tr>
 </table>
 
-<details>
-<summary><b>More screenshots</b></summary>
-<br>
-<table>
-  <tr>
-    <td align="center"><img src="assets/screenshots/t-reports.jpg" width="190" alt="Teacher reports: attendance across subjects, by subject and the attendance heartbeat"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Reports</sub></td>
-  </tr>
-</table>
-</details>
+## What is Tatak?
 
-## About
+Tatak replaces paper sign-in sheets and roll call. There are two apps:
 
-Tatak is QR code attendance for schools. The teacher opens a session, the class scans its QR code, and every check-in is recorded with the time. No paper sign-in sheets and no roll call.
+- **Tatak Student**: join classes, scan the session QR code, see your attendance.
+- **Tatak Teacher**: create subjects, run sessions, read reports.
 
-There are two apps. **Tatak Student** is for joining classes and checking in. **Tatak Teacher** is for creating subjects, running sessions and reading reports.
+## Features
 
-## What it can do
+**Students**
 
-**For students**
+- Join a class with the join code your teacher shares.
+- Check in by scanning the teacher's screen. It works only while the session is open.
+- See your attendance per subject, with a chart of every session.
+- See your classmates and teacher in each subject.
 
-- **Join a class.** Enter the join code your teacher shares.
-- **Check in.** Scan the session QR code. It works only while the session is open.
-- **Your attendance.** See how many sessions you attended in each subject, with a chart of every session.
-- **Classmates.** See who else is enrolled in a subject, and who the teacher is.
+**Teachers**
 
-**For teachers**
+- Create subjects and share the join code.
+- Start a session now or schedule one with a start and end time.
+- The QR code changes after every scan, so a photo of it cannot be reused.
+- Reports per session, per subject and per student, lowest attendance first.
 
-- **Subjects.** Create a subject and share its join code with the class.
-- **Sessions.** Start a session now or schedule one, with a start and an end date and time. Students can check in only within that window.
-- **Students.** See who is enrolled in each subject and remove a student when needed.
-- **Reports.** Attendance per session, per subject and per student, lowest attendance first.
+**Everyone**
 
-**For everyone**
-
-- **Accounts.** Sign in with email and password, change your name, password and profile photo, or delete your account.
-- **Updates in the app.** Settings, App Update checks for a new version, downloads it and opens the installer.
+- Email and password accounts, with profile photo, name and password changes, and account deletion.
+- Works offline: records are kept on the phone and synced when the connection returns.
+- Built-in updates: Settings, App Update downloads the newest version, checks it and opens the installer.
 
 ## Download
 
-Get the newest version from **[Releases](https://github.com/Levi-crown/TATAK-qr-code-attendance-/releases/latest)**.
+1. Open **[Releases](https://github.com/Levi-crown/TATAK-qr-code-attendance-/releases/latest)** and pick the one marked **Latest**.
+2. Download the APK for you:
+
+| File | For |
+| :--- | :--- |
+| `Tatak-Student-x.x.x.apk` | Students |
+| `Tatak-Teacher-x.x.x.apk` | Teachers |
+
+3. Open the file on your phone and allow the install.
 
 > [!IMPORTANT]
-> **Make sure you download the latest version.** Pick the release marked **Latest**, not an older one.
+> **Coming from a version older than 1.1.0?** Uninstall the old app first, then install the new one. Version 1.1.0 is signed with a new key, so it cannot install over the old version.
 
-| File | Pick this if |
+## Tech stack
+
+| Part | Built with |
 | :--- | :--- |
-| `Tatak-Student-x.x.x.apk` | You are a student. |
-| `Tatak-Teacher-x.x.x.apk` | You are a teacher. |
+| App | [Flutter](https://flutter.dev) 3.50 and Dart |
+| Native Android code | Kotlin (in-app updater, integrity checks) |
+| Accounts | Firebase Authentication |
+| Cloud database | Cloud Firestore, locked down with Firestore Security Rules |
+| Local database | SQLite, encrypted with SQLCipher (`sqflite_sqlcipher`) |
+| Key storage | Android Keystore (`flutter_secure_storage`) |
+| QR codes | `qr_flutter` to show them, `mobile_scanner` to scan them |
+| Charts | `fl_chart` |
+| Reminders | `flutter_local_notifications` |
+| Design | Custom liquid-glass UI, Plus Jakarta Sans and JetBrains Mono fonts |
+| Hardening | R8 shrinking, Dart obfuscation, BLA anti-reverse-engineering |
+| Distribution | GitHub Releases, with SHA-256 checks on every update |
 
-> [!NOTE]
-> The apps need the Tatak server your school runs. Ask your school for access.
+## Security
 
-## Privacy
-
-- Passwords are never stored as written. Only a salted PBKDF2 hash is kept.
-- Classmates see only your name, course and section. Email addresses are never shown.
-- No ads and no tracking.
-
-Built with Flutter, Dart, Kotlin and FastAPI.
+- **No fake check-ins.** Only the teacher's phone can read the live QR code. A student must scan it in person, and each code works once.
+- **Tamper protection.** A modified or re-signed copy of the app refuses to open.
+- **Anti-cracking.** The app will not run next to tools like MT Manager, APK Editor, Lucky Patcher, GameGuardian, Xposed/LSPosed, Frida or app cloners, or on rooted phones.
+- **Encrypted on the phone.** The local attendance database is encrypted, and its key lives in the Android Keystore.
+- **Private by default.** Classmates see only your name, course and section, never your email. No ads and no tracking.
 
 ## Legal
 
-Tatak QR Attendance is free to use, but it is not open source. All rights reserved.
+Tatak QR Code Attendance is free to use, but it is not open source. The source code is not published. All rights reserved.
 
 <br>
 
