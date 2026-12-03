@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="TATAK — QR Code School Attendance">
+  <style>
+    .bg { fill: #0b1220; }
+    .cell { fill: #1f6feb; opacity: .18; animation: blink 3s ease-in-out infinite; }
+    .finder { fill: none; stroke: #58a6ff; stroke-width: 6; }
+    .finder-in { fill: #58a6ff; }
+    .laser { fill: url(#laser); animation: scan 2.4s ease-in-out infinite alternate; }
+    .title { font: 800 72px 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #ffffff; letter-spacing: 10px;
+             opacity: 0; animation: rise .9s .2s ease-out forwards; }
+    .sub { font: 500 22px 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #8b949e;
+           opacity: 0; animation: rise .9s .7s ease-out forwards; }
+    .tick { fill: none; stroke: #3fb950; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round;
+            stroke-dasharray: 60; stroke-dashoffset: 60; animation: draw 3s 1.2s ease-out infinite; }
+    @keyframes scan { from { transform: translateY(40px); } to { transform: translateY(200px); } }
+    @keyframes blink { 0%, 100% { opacity: .12; } 50% { opacity: .45; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes draw { 0% { stroke-dashoffset: 60; } 30%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 60; opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+  </style>
+  <defs>
+    <linearGradient id="laser" x1="0" x2="1">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#3fb950" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect class="bg" width="900" height="260" rx="18"/>
+
+  <!-- QR-like code -->
+  <g transform="translate(50,40)">
+    <rect class="finder" x="3" y="3" width="54" height="54" rx="6"/><rect class="finder-in" x="18" y="18" width="24" height="24" rx="3"/>
+    <rect class="finder" x="123" y="3" width="54" height="54" rx="6"/><rect class="finder-in" x="138" y="18" width="24" height="24" rx="3"/>
+    <rect class="finder" x="3" y="123" width="54" height="54" rx="6"/><rect class="finder-in" x="18" y="138" width="24" height="24" rx="3"/>
+    <rect class="cell" x="72" y="6" width="18" height="18" style="animation-delay:.1s"/>
+    <rect class="cell" x="96" y="30" width="18" height="18" style="animation-delay:.6s"/>
+    <rect class="cell" x="72" y="54" width="18" height="18" style="animation-delay:1.1s"/>
+    <rect class="cell" x="6" y="72" width="18" height="18" style="animation-delay:.4s"/>
+    <rect class="cell" x="54" y="78" width="18" height="18" style="animation-delay:1.6s"/>
+    <rect class="cell" x="96" y="84" width="18" height="18" style="animation-delay:.9s"/>
+    <rect class="cell" x="144" y="72" width="18" height="18" style="animation-delay:1.3s"/>
+    <rect class="cell" x="72" y="108" width="18" height="18" style="animation-delay:.2s"/>
+    <rect class="cell" x="120" y="114" width="18" height="18" style="animation-delay:1.8s"/>
+    <rect class="cell" x="160" y="132" width="18" height="18" style="animation-delay:.7s"/>
+    <rect class="cell" x="78" y="156" width="18" height="18" style="animation-delay:1.4s"/>
+    <rect class="cell" x="126" y="160" width="18" height="18" style="animation-delay:.3s"/>
+    <rect class="cell" x="30" y="100" width="18" height="18" style="animation-delay:2s"/>
+  </g>
+  <rect class="laser" x="34" y="0" width="212" height="4" rx="2"/>
+
+  <text class="title" x="300" y="130">TATAK</text>
+  <text class="sub" x="304" y="172">QR Code School Attendance · Teacher + Student apps</text>
+  <path class="tick" d="M790 110 l18 20 l36 -44"/>
+</svg>
