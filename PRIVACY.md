@@ -46,7 +46,7 @@ Firestore Security Rules decide who can read and write each record, so a student
 
 ## Keeping it safe
 
-Everything the apps send travels over HTTPS. The apps refuse to run if they were modified, or alongside tools that can read or change another app's data.
+Everything the apps send travels over HTTPS.
 
 ## Notifications
 
