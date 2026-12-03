@@ -15,16 +15,82 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/t-session-qr.jpg" width="190" alt="An active session with its QR code and the present count"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/s-scan.jpg" width="190" alt="The student scanner pointed at the camera view"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-welcome.jpg" width="190" alt="Teacher app welcome screen with the schoolhouse"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-signin.jpg" width="190" alt="Teacher sign-in form"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-create-account.jpg" width="190" alt="Teacher create-account form filled in"></td>
     <td align="center" width="25%"><img src="assets/screenshots/t-dashboard.jpg" width="190" alt="Dashboard with subjects, students and the attendance rate"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Teacher app</sub></td>
+    <td align="center"><sub>Teacher sign in</sub></td>
+    <td align="center"><sub>Teacher sign up</sub></td>
+    <td align="center"><sub>Teacher dashboard</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="assets/screenshots/t-menu.jpg" width="190" alt="Teacher navigation menu"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-add-subject.jpg" width="190" alt="Add Subject form"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-join-code.jpg" width="190" alt="Subject created dialog showing the join code"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-subjects.jpg" width="190" alt="List of the teacher's subjects"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Menu</sub></td>
+    <td align="center"><sub>Add a subject</sub></td>
+    <td align="center"><sub>Join code</sub></td>
+    <td align="center"><sub>My subjects</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="assets/screenshots/t-subject.jpg" width="190" alt="A subject with Start Attendance and its enrolled students"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-session-time.jpg" width="190" alt="Sheet for choosing when the session starts and ends"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-session-qr.jpg" width="190" alt="An active session with its QR code and the present count"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-attendance.jpg" width="190" alt="Attendance overview per subject"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Subject</sub></td>
+    <td align="center"><sub>Session time</sub></td>
+    <td align="center"><sub>Live session QR</sub></td>
+    <td align="center"><sub>Attendance today</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="assets/screenshots/t-reports.jpg" width="190" alt="Reports across subjects, per session and per student"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-settings.jpg" width="190" alt="Teacher settings"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-update.jpg" width="190" alt="App update dialog saying the app is up to date"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/s-welcome.jpg" width="190" alt="Student app welcome screen"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Reports</sub></td>
+    <td align="center"><sub>Settings</sub></td>
+    <td align="center"><sub>App update</sub></td>
+    <td align="center"><sub>Student app</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="assets/screenshots/s-signin.jpg" width="190" alt="Student sign-in form"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/s-create-account.jpg" width="190" alt="Student create-account form with course and section"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/s-course.jpg" width="190" alt="Course picker listing degree programs"></td>
     <td align="center" width="25%"><img src="assets/screenshots/s-home.jpg" width="190" alt="Student home with Scan Session, Join a Class and enrolled subjects"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Teacher shows the QR</sub></td>
-    <td align="center"><sub>Student scans it</sub></td>
-    <td align="center"><sub>Teacher dashboard</sub></td>
+    <td align="center"><sub>Student sign in</sub></td>
+    <td align="center"><sub>Student sign up</sub></td>
+    <td align="center"><sub>Choose your course</sub></td>
     <td align="center"><sub>Student home</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="assets/screenshots/s-join-class.jpg" width="190" alt="Join a Class dialog with a join code typed in"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/s-classmates.jpg" width="190" alt="Subject members with the teacher and classmates"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/s-menu.jpg" width="190" alt="Student navigation menu"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/s-attendance.jpg" width="190" alt="Student attendance report with streak and per-session chart"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Join a class</sub></td>
+    <td align="center"><sub>Classmates</sub></td>
+    <td align="center"><sub>Menu</sub></td>
+    <td align="center"><sub>Your attendance</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="assets/screenshots/s-settings.jpg" width="190" alt="Student settings"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Settings</sub></td>
   </tr>
 </table>
 
@@ -44,9 +110,15 @@ When a student scans with no connection, the check-in is saved on the phone and 
 
 Online, the two phones talk through Firebase. The teacher's screen updates live as students scan, without pulling to refresh. Firebase only carries what the other phone needs to see: join codes, class lists, the running session and a short summary of each finished one. That summary is also how a new phone, or the app after a reinstall, gets its records back when you sign in.
 
-### Made so the QR can't be shared
+### One scan per code, one phone per account
 
-A photo of the QR sent to a group chat doesn't work. Each code is good for one scan and changes on the teacher's screen the moment a student uses it. A student can also check in only from the phone their account last signed in on, and one phone can check in only one account per session. The selfie lets the teacher see who actually scanned.
+Each QR code works for exactly one scan. The moment a student scans it, the teacher's screen swaps in a fresh code on its own, so the class only sees the QR change and nobody has to tap anything. A photo of the code sent to a group chat is useless by the time anyone opens it. If someone does scan an old code, the app tells them it was already used and to scan the new one on the teacher's screen.
+
+A student account is tied to one phone. Signing in makes that phone the account's phone, and the app remembers it online. If someone signs in to the same account on another phone, the account moves there, and the first phone can no longer check it in: it says the account was signed in on another phone. So a classmate can't take your password, sign in on their own phone and check you in from somewhere else without your phone losing it.
+
+It works the other way too. During a session, one phone can check in only one account. A student who signs out and signs in to a friend's account on the same phone can't check in a second time.
+
+These checks run on Firebase, in the Security Rules, and not only in the app, so a modified copy of the app can't skip them. The selfie taken at each scan lets the teacher see who was holding the phone.
 
 ## What it can do
 
@@ -71,99 +143,6 @@ A photo of the QR sent to a group chat doesn't work. Each code is good for one s
 - Sign up with email and password, and reset a forgotten password by email.
 - Change your name, password and profile photo, or delete your account and everything in it.
 - Settings, App Update checks GitHub for a new version, downloads it, checks it and opens the installer.
-
-## Screenshots
-
-### Sign in and create an account
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/t-welcome.jpg" width="190" alt="Teacher app welcome screen with the schoolhouse"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-signin.jpg" width="190" alt="Teacher sign-in form"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-create-account.jpg" width="190" alt="Teacher create-account form filled in"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/s-welcome.jpg" width="190" alt="Student app welcome screen"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Teacher welcome</sub></td>
-    <td align="center"><sub>Teacher sign in</sub></td>
-    <td align="center"><sub>Teacher sign up</sub></td>
-    <td align="center"><sub>Student welcome</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/s-signin.jpg" width="190" alt="Student sign-in form"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/s-create-account.jpg" width="190" alt="Student create-account form with course and section"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/s-course.jpg" width="190" alt="Course picker listing degree programs"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Student sign in</sub></td>
-    <td align="center"><sub>Student sign up</sub></td>
-    <td align="center"><sub>Choose your course</sub></td>
-  </tr>
-</table>
-
-### Teacher app
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/t-menu.jpg" width="190" alt="Teacher navigation menu"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-add-subject.jpg" width="190" alt="Add Subject form"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-join-code.jpg" width="190" alt="Subject created dialog showing the join code"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-subjects.jpg" width="190" alt="List of the teacher's subjects"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Menu</sub></td>
-    <td align="center"><sub>Add a subject</sub></td>
-    <td align="center"><sub>Join code</sub></td>
-    <td align="center"><sub>My subjects</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/t-subject.jpg" width="190" alt="A subject with Start Attendance and its enrolled students"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-session-time.jpg" width="190" alt="Sheet for choosing when the session starts and ends"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-session-qr.jpg" width="190" alt="Active session QR code with present count"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-attendance.jpg" width="190" alt="Attendance overview per subject"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Subject</sub></td>
-    <td align="center"><sub>Session time</sub></td>
-    <td align="center"><sub>Live session</sub></td>
-    <td align="center"><sub>Attendance today</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/t-reports.jpg" width="190" alt="Reports across subjects, per session and per student"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-settings.jpg" width="190" alt="Teacher settings"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/t-update.jpg" width="190" alt="App update dialog saying the app is up to date"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Reports</sub></td>
-    <td align="center"><sub>Settings</sub></td>
-    <td align="center"><sub>App update</sub></td>
-  </tr>
-</table>
-
-### Student app
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/s-join-class.jpg" width="190" alt="Join a Class dialog with a join code typed in"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/s-scan.jpg" width="190" alt="Scanner screen"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/s-classmates.jpg" width="190" alt="Subject members with the teacher and classmates"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/s-menu.jpg" width="190" alt="Student navigation menu"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Join a class</sub></td>
-    <td align="center"><sub>Scan the QR</sub></td>
-    <td align="center"><sub>Classmates</sub></td>
-    <td align="center"><sub>Menu</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/s-attendance.jpg" width="190" alt="Student attendance report with streak and per-session chart"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/s-settings.jpg" width="190" alt="Student settings"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Your attendance</sub></td>
-    <td align="center"><sub>Settings</sub></td>
-  </tr>
-</table>
 
 ## Download
 
