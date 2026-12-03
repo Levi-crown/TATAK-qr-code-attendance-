@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/school.svg" alt="Tatak QR Attendance" width="100%"></p>
+<p align="center"><img src="assets/school.svg" alt="Tatak QR Code Attendance" width="100%"></p>
 
 <p align="center">
   <b><a href="https://github.com/Levi-crown/TATAK-qr-code-attendance-/releases/latest">Download the latest APK</a></b><br>
