@@ -160,9 +160,6 @@ Open the file on your phone and allow the install. Once it is on your phone, lat
 
 ## Security
 
-- The app checks its own signature when it opens. A copy that was modified or re-signed refuses to start.
-- It won't run alongside MT Manager, APK Editor, Lucky Patcher, GameGuardian, Xposed, LSPosed, Frida, app cloners or root tools, or with a debugger attached.
-- The code is shrunk and obfuscated, and the Android part is hardened against reverse engineering with BLA.
 - The local database is encrypted with SQLCipher (AES-256), and its key is kept in the Android Keystore, never in the app file.
 - Firestore Security Rules decide who can read and write each record. Only the teacher's phone can read the live QR, and a check-in needs the current one-scan code.
 - Everything the app sends goes over HTTPS.
@@ -181,7 +178,7 @@ Open the file on your phone and allow the install. Once it is on your phone, lat
 | Part | What it uses |
 | :--- | :--- |
 | App | Flutter 3.50 and Dart, one codebase for both apps |
-| Android | Kotlin for the in-app updater and the tamper checks |
+| Android | Kotlin for the in-app updater |
 | Accounts | Firebase Authentication, email and password |
 | Online data | Cloud Firestore, with live listeners and Security Rules |
 | Offline data | SQLite encrypted with SQLCipher, through `sqflite_sqlcipher` |
@@ -190,7 +187,6 @@ Open the file on your phone and allow the install. Once it is on your phone, lat
 | Charts | `fl_chart` |
 | Notifications | `flutter_local_notifications`, made on the phone with no push server |
 | Design | A white and green liquid-glass look, Plus Jakarta Sans and JetBrains Mono |
-| Hardening | R8, Dart obfuscation and BLA |
 | Updates | GitHub Releases, each download checked against its SHA-256 |
 
 ## Open-source licenses
