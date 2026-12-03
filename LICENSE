@@ -1,0 +1,70 @@
+Tatak QR Code Attendance - Proprietary License
+
+Copyright (c) 2026 Levi Crown. All rights reserved.
+
+This license covers the Tatak QR Code Attendance Android applications, Tatak Teacher and Tatak
+Student, including their source code, compiled application packages (APK and Android App
+Bundle), design, graphics, text, name and logo (together, "the Software").
+
+1. Ownership
+
+   The Software is owned by Levi Crown and is protected by copyright and other intellectual
+   property laws. It is licensed, not sold. No ownership rights are transferred to you.
+
+2. What you may do
+
+   You may download the official Software from the official releases at
+   https://github.com/Levi-crown/TATAK-qr-code-attendance-/releases, install it on devices you
+   own or control, and use it to take and check attendance for your own classes, in line with
+   the Terms of Use.
+
+3. What you may not do
+
+   Unless Levi Crown gives you written permission, you may not:
+
+   a. copy, reproduce, republish, re-upload or redistribute the Software, in whole or in part,
+      including on app stores or websites;
+   b. modify, translate, adapt, re-sign or create derivative works of the Software;
+   c. decompile, disassemble, reverse engineer, or try to extract the source code of the
+      Software, except where applicable law expressly allows it despite this restriction;
+   d. sell, rent, lease, sublicense or otherwise make the Software available to others for any
+      commercial purpose;
+   e. remove, change or hide any copyright, trademark, attribution or other notices in the
+      Software;
+   f. get around, disable or interfere with any security, integrity or anti-tamper feature of
+      the Software, or use it to record attendance for someone who was not there;
+   g. use the name "Tatak", its logo or its look to promote another product.
+
+4. Third-party components and services
+
+   The Software includes components owned by others, which are licensed under their own terms
+   and are not covered by this license. They include Flutter and the Dart SDK (BSD-3-Clause),
+   the FlutterFire plugins (BSD-3-Clause), SQLCipher (BSD-3-Clause), the fonts Plus Jakarta Sans
+   and JetBrains Mono (SIL Open Font License 1.1), and other Flutter and Dart packages under
+   their own licenses (listed in the README and in the app under Settings > Licenses). The
+   Software uses Firebase and Google ML Kit, which are provided by Google under Google's terms.
+
+5. Termination
+
+   This license ends automatically if you break any of its terms. When it ends, you must stop
+   using the Software and delete all copies you have.
+
+6. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+   BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. ATTENDANCE RECORDS MAY BE LATE, INCOMPLETE OR LOST, FOR EXAMPLE WHEN A
+   PHONE IS OFFLINE, RESET OR LOST.
+
+7. Limitation of liability
+
+   IN NO EVENT SHALL LEVI CROWN BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+   AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+   SOFTWARE OR THE USE OF OR OTHER DEALINGS IN THE SOFTWARE, TO THE FULLEST EXTENT ALLOWED BY LAW.
+
+8. Governing law
+
+   This license is governed by the laws of the Republic of the Philippines.
+
+For permission requests, contact Levi Crown on Telegram at https://t.me/levicrown or through
+https://github.com/Levi-crown.
