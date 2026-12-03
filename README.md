@@ -1,4 +1,10 @@
-<h1 align="center">Tatak QR Attendance</h1>
+<p align="center"><img src="assets/banner.svg" alt="Tatak QR Attendance" width="100%"></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+</p>
 
 <p align="center">
   <b><a href="https://github.com/Levi-crown/TATAK-qr-code-attendance-/releases/latest">Download the latest APK</a></b><br>
@@ -38,6 +44,8 @@
 ## About
 
 Tatak is QR code attendance for schools. The teacher opens a session, the class scans its QR code, and every check-in is recorded with the time. No paper sign-in sheets and no roll call.
+
+<p align="center"><img src="assets/flow.svg" alt="How attendance works: create class, join with code, start attendance, scan and selfie" width="100%"></p>
 
 There are two apps. **Tatak Student** is for joining classes and checking in. **Tatak Teacher** is for creating subjects, running sessions and reading reports.
 
