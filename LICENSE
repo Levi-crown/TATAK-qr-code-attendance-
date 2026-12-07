@@ -39,10 +39,12 @@ Bundle), design, graphics, text, name and logo (together, "the Software").
 
    The Software includes components owned by others, which are licensed under their own terms
    and are not covered by this license. They include Flutter and the Dart SDK (BSD-3-Clause),
-   the FlutterFire plugins (BSD-3-Clause), SQLCipher (BSD-3-Clause), the fonts Plus Jakarta Sans
-   and JetBrains Mono (SIL Open Font License 1.1), and other Flutter and Dart packages under
-   their own licenses (listed in the README and in the app under Settings > Licenses). The
-   Software uses Firebase and Google ML Kit, which are provided by Google under Google's terms.
+   the FlutterFire plugins (BSD-3-Clause), SQLCipher (BSD-3-Clause), the MobileFaceNet face
+   recognition model by Marcos Carlomagno (BSD-3-Clause), TensorFlow Lite for Flutter
+   (Apache-2.0), the fonts Plus Jakarta Sans and JetBrains Mono (SIL Open Font License 1.1),
+   and other Flutter and Dart packages under their own licenses (listed in the README and in
+   the app under Settings > Licenses). The Software uses Firebase, Google ML Kit and Google
+   Nearby Connections, which are provided by Google under Google's terms.
 
 5. Termination
 

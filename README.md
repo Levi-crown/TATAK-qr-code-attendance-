@@ -50,7 +50,7 @@
     <td align="center"><sub>My subjects</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/t-subject.jpg" width="190" alt="A subject with Start Attendance and its enrolled students"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-subject.jpg" width="190" alt="A subject with Start Attendance and its enrolled students, each with a student ID and a Verified badge"></td>
     <td align="center" width="25%"><img src="assets/screenshots/t-session-time.jpg" width="190" alt="Sheet for choosing when the session starts and ends"></td>
     <td align="center" width="25%"><img src="assets/screenshots/t-session-qr.jpg" width="190" alt="An active session with its QR code and the present count"></td>
     <td align="center" width="25%"><img src="assets/screenshots/t-attendance.jpg" width="190" alt="Attendance overview per subject"></td>
@@ -77,7 +77,7 @@
     <td align="center" width="25%"><img src="assets/screenshots/s-signin.jpg" width="190" alt="Student sign-in form"></td>
     <td align="center" width="25%"><img src="assets/screenshots/s-create-account.jpg" width="190" alt="Student create-account form with course and section"></td>
     <td align="center" width="25%"><img src="assets/screenshots/s-course.jpg" width="190" alt="Course picker listing degree programs"></td>
-    <td align="center" width="25%"><img src="assets/screenshots/s-home.jpg" width="190" alt="Student home with Scan Session, Join a Class and enrolled subjects"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/s-home.jpg" width="190" alt="Student home with Scan Session, Join a Class and an enrolled subject"></td>
   </tr>
   <tr>
     <td align="center"><sub>Student sign in</sub></td>
@@ -98,10 +98,14 @@
     <td align="center"><sub>Your attendance</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="assets/screenshots/s-settings.jpg" width="190" alt="Student settings"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/s-settings.jpg" width="190" alt="Student settings with the student number and a registered Face ID"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/s-update-card.jpg" width="190" alt="Green card on the student home announcing a new version, with an Update Now button"></td>
+    <td align="center" width="25%"><img src="assets/screenshots/t-share.jpg" width="190" alt="Teacher sharing a class join link from the subject page"></td>
   </tr>
   <tr>
     <td align="center"><sub>Settings</sub></td>
+    <td align="center"><sub>New update card</sub></td>
+    <td align="center"><sub>Share a join link</sub></td>
   </tr>
 </table>
 
@@ -109,15 +113,17 @@
 
 Tatak is a QR code attendance system for schools. *Tatak* is Filipino for a stamp or mark, and that is what the app does: it stamps each student present.
 
-The teacher opens a session for a class and the phone shows a QR code. Students scan it with the student app, and their names appear on the teacher's screen as they check in, each with the time and a small selfie taken during the scan. When the session ends, everyone who did not scan is marked absent. Nobody passes a sign-in sheet around or calls names one by one.
+The teacher opens a session for a class and the phone shows a QR code. Students scan it with the student app, and their names appear on the teacher's screen as they check in, each with the time. When the session ends, everyone who did not scan is marked absent. Nobody passes a sign-in sheet around or calls names one by one.
 
 There are two apps. **Tatak Teacher** creates classes, runs sessions and keeps the reports. **Tatak Student** joins classes, scans the QR and shows the student their own attendance.
+
+Before a student can scan, they register their Face ID once in Settings. The app reads the face with machine learning that runs on the phone: Google ML Kit finds the face and a MobileFaceNet model on TensorFlow Lite turns it into a face print. The face print never leaves the phone. The teacher only sees whether each student is verified.
 
 ### Works offline, syncs when it can
 
 Tatak is a hybrid app. Every record lives first in a database on the phone, so the apps open and show your classes, students and reports with no internet at all.
 
-When a student scans with no connection, the check-in is saved on the phone and the app says so. It is sent the next time the app syncs, and the session still accepts it up to 30 minutes after it ends. A sync runs whenever you open a screen while the phone is online, so a saved check-in usually goes through within seconds of the signal coming back.
+Check-ins work offline too. If the room has no internet, the teacher keeps the session open, students scan as usual, and each check-in reaches the teacher's phone and shows up on the list right away. The one-scan rule still holds: the code changes after every scan. If a student's phone can't reach the teacher's, the app says so and saves nothing, so nobody can scan a photo at home and send it in later.
 
 Online, the two phones talk through Firebase. The teacher's screen updates live as students scan, without pulling to refresh. Firebase only carries what the other phone needs to see: join codes, class lists, the running session and a short summary of each finished one. That summary is also how a new phone, or the app after a reinstall, gets its records back when you sign in.
 
@@ -129,23 +135,26 @@ A student account is tied to one phone. Signing in makes that phone the account'
 
 It works the other way too. During a session, one phone can check in only one account. A student who signs out and signs in to a friend's account on the same phone can't check in a second time.
 
-These checks run on Firebase, in the Security Rules, and not only in the app, so a modified copy of the app can't skip them. The selfie taken at each scan lets the teacher see who was holding the phone.
+These checks run on Firebase, in the Security Rules, and not only in the app, so a modified copy of the app can't skip them. Only students with a registered Face ID can open the scanner at all.
 
 ## What it can do
 
 ### For teachers
 
 - Create a subject with its section and get a six-character join code to give the class.
+- Share a join link from the subject page. A student who taps it on their phone opens Tatak and joins the class.
 - Start a session now, or pick when it starts and ends. Students can check in only inside that window, and the session closes by itself.
-- Watch the present count go up live, with each student's check-in time and selfie.
-- See who is enrolled in each subject, and remove a student.
+- Watch the present count go up live, with each student's check-in time.
+- See who is enrolled in each subject, with their student ID and whether they verified their Face ID, and remove a student.
 - Reports per subject, per session and per student, with the lowest attendance first, so you know who to talk to.
 
 ### For students
 
-- Join a class with the code your teacher gives you.
-- Scan the session QR to check in, even with no internet.
-- Get a notification when a session of your class starts, and another when your attendance is recorded.
+- Join a class with the code your teacher gives you, or tap the join link they share.
+- Register your Face ID once. After that, Scan Session opens the scanner straight away.
+- Scan the session QR to check in, even when the room has no internet.
+- Get notified when a session of your class is scheduled, starts, ends or is cancelled, even with the app closed.
+- Add your student number if you want your teacher to see it. It is optional.
 - See your attendance per subject, your streak, and a chart of every session.
 - See who else is in each class and who the teacher is. Classmates see your name, course and section, never your email.
 
@@ -153,7 +162,7 @@ These checks run on Firebase, in the Security Rules, and not only in the app, so
 
 - Sign up with email and password, and reset a forgotten password by email.
 - Change your name, password and profile photo, or delete your account and everything in it.
-- Settings, App Update checks GitHub for a new version, downloads it, checks it and opens the installer.
+- When a new version is out, a green card on the home screen says so. Tap it and the download starts. Settings, App Update does the same on demand: it checks GitHub, downloads the file, verifies it and opens the installer.
 
 ## Download
 
@@ -174,6 +183,7 @@ Open the file on your phone and allow the install. Once it is on your phone, lat
 - The local database is encrypted with SQLCipher (AES-256), and its key is kept in the Android Keystore, never in the app file.
 - Firestore Security Rules decide who can read and write each record. Only the teacher's phone can read the live QR, and a check-in needs the current one-scan code.
 - Everything the app sends goes over HTTPS.
+- Face prints stay on the phone. Firebase stores only whether a student is verified.
 
 ## Built with
 
@@ -187,13 +197,15 @@ Open the file on your phone and allow the install. Once it is on your phone, lat
 | Keys | Android Keystore, through `flutter_secure_storage` |
 | QR codes | `qr_flutter` to draw them, `mobile_scanner` (Google ML Kit) to read them |
 | Charts | `fl_chart` |
-| Notifications | `flutter_local_notifications`, made on the phone with no push server |
+| Notifications | `flutter_local_notifications`, with `flutter_foreground_task` keeping a watch for sessions while the app is closed; no push server |
+| Face ID | Google ML Kit face detection and a MobileFaceNet model on TensorFlow Lite, all on the phone |
+| Join links | Firebase Hosting and Android App Links |
 | Design | A white and green liquid-glass look, Plus Jakarta Sans and JetBrains Mono |
 | Updates | GitHub Releases, each download checked against its SHA-256 |
 
-## Open-source licenses
+## Third-party licenses
 
-Tatak is built on open-source software. Each part keeps its own license, and the full texts are in the app under Settings, Licenses.
+Tatak is closed source, but it uses the third-party software below. Each part keeps its own license, and the full texts are in the app under Settings, Licenses.
 
 | Software | License |
 | :--- | :--- |
@@ -209,6 +221,10 @@ Tatak is built on open-source software. Each part keeps its own license, and the
 | [`image_picker`](https://pub.dev/packages/image_picker), [`shared_preferences`](https://pub.dev/packages/shared_preferences), [`url_launcher`](https://pub.dev/packages/url_launcher), [`http`](https://pub.dev/packages/http), [`path`](https://pub.dev/packages/path) | BSD-3-Clause |
 | [`permission_handler`](https://pub.dev/packages/permission_handler), [`image`](https://pub.dev/packages/image) | MIT |
 | [`timezone`](https://pub.dev/packages/timezone) | BSD-2-Clause |
+| [`camera`](https://pub.dev/packages/camera), [`share_plus`](https://pub.dev/packages/share_plus) | BSD-3-Clause |
+| [`google_mlkit_face_detection`](https://pub.dev/packages/google_mlkit_face_detection), [`flutter_foreground_task`](https://pub.dev/packages/flutter_foreground_task) | MIT |
+| [`tflite_flutter`](https://pub.dev/packages/tflite_flutter), [`app_links`](https://pub.dev/packages/app_links) | Apache-2.0 |
+| [MobileFaceNet model](https://github.com/MCarlomagno/FaceRecognitionAuth) by Marcos Carlomagno | BSD-3-Clause |
 | [Plus Jakarta Sans](https://github.com/tokotype/PlusJakartaSans) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) fonts | SIL Open Font License 1.1 |
 
 Firebase and Google ML Kit are Google services, used under the [Google APIs Terms of Service](https://developers.google.com/terms) and the [Firebase terms](https://firebase.google.com/terms).

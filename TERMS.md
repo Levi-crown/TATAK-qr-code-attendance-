@@ -18,7 +18,7 @@ The apps are for recording who was really in class. You agree not to:
 
 - check in for someone else, or let someone else check in for you;
 - share the session QR code, its picture or a photo of the teacher's screen with anyone who is not in the room;
-- try to get around the one-scan QR code, the phone check or the selfie.
+- try to get around the one-scan QR code, the phone check or Face ID.
 
 Your school's own rules on attendance apply on top of these terms.
 
@@ -33,7 +33,7 @@ You also agree not to:
 
 ## 5. Your records
 
-Attendance records are kept on your phone and, as the [Privacy Policy](PRIVACY.md) explains, partly online. A check-in made offline is sent when the phone is back online, and a session accepts it for up to 30 minutes after it ends; one sent later is refused. Teachers should check their reports and keep their own copy of anything their school requires.
+Attendance records are kept on your phone and, as the [Privacy Policy](PRIVACY.md) explains, partly online. With no internet, a check-in counts only if it reaches the teacher's phone during the session; the app never saves one to send later. Teachers should check their reports and keep their own copy of anything their school requires.
 
 ## 6. A free app, provided as is
 
